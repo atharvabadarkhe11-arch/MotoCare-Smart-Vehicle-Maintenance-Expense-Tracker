@@ -1,0 +1,62 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Dark Mode. -->
+    <style name="Base.Theme.MotoCare" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/blue_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <item name="android:colorBackground">@color/backgroundColor</item>
+        <item name="colorSurface">@color/cardColor</item>
+        <item name="colorOnSurface">@color/textColorPrimary</item>
+        <item name="colorOnBackground">@color/textColorPrimary</item>
+
+        <!-- Control Tints for RadioButtons & Checkboxes in Dark Mode -->
+        <item name="colorControlNormal">#94A3B8</item>
+        <item name="colorControlActivated">@color/colorAccent</item>
+        <item name="colorControlHighlight">#3338BDF8</item>
+
+        <!-- Dynamic Text Color for forms -->
+        <item name="android:textColor">@color/textColorPrimary</item>
+        <item name="android:textColorHint">@color/textColorSecondary</item>
+        <item name="editTextColor">@color/textColorPrimary</item>
+
+        <!-- Custom TextInputLayout Style -->
+        <item name="textInputStyle">@style/CustomTextInputLayout</item>
+
+        <!-- Window Animations -->
+        <item name="android:windowAnimationStyle">@style/CustomWindowAnimation</item>
+
+        <!-- Date Picker Theme for Dark Mode -->
+        <item name="android:datePickerDialogTheme">@style/CustomDatePickerDialogTheme</item>
+    </style>
+
+    <style name="CustomTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/colorAccent</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="hintTextColor">@color/colorAccent</item>
+        <item name="android:textColorHint">@color/textColorSecondary</item>
+        <item name="boxBackgroundColor">@color/cardColor</item>
+    </style>
+
+    <style name="CustomDatePickerDialogTheme" parent="Theme.MaterialComponents.DayNight.Dialog">
+        <item name="colorPrimary">@color/colorAccent</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">#1B2230</item> <!-- Text color on the header -->
+        <item name="colorSurface">#1B2230</item> <!-- Calendar background -->
+        <item name="colorOnSurface">@color/white</item> <!-- Number text color -->
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorPrimaryInverse">@color/white</item>
+        <item name="android:textColorSecondary">@color/textColorSecondary</item>
+        <item name="android:colorBackground">#1B2230</item> <!-- Explicitly force Window background -->
+    </style>
+
+    <style name="Theme.MotoCare" parent="Base.Theme.MotoCare" />
+</resources>

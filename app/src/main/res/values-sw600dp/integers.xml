@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="dashboard_summary_columns">4</integer>
+    <integer name="quick_actions_columns">4</integer>
+    <integer name="vehicle_list_columns">2</integer>
+    <integer name="details_actions_columns">4</integer>
+    <integer name="analytics_grid_columns">2</integer>
+</resources>
